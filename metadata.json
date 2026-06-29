@@ -1,0 +1,6 @@
+{
+  "name": "Whisper Walkie",
+  "description": "An encrypted 1-to-1 walkie-talkie and Snapchat-style ephemeral messaging app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
